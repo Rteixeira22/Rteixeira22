@@ -52,7 +52,7 @@
 <br/>
 
 <div align="center">
-  <picture><source media="(prefers-color-scheme: light)" srcset="./assets/sobre-light.svg"/><img src="./assets/sobre.svg" width="850" alt="Sou full-stack developer na Universidade de Aveiro e trabalho sobretudo em backend. Estou a terminar o mestrado em Comunicação e Tecnologias Web e procuro a próxima equipa."/></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="./assets/sobre-light.svg"/><img src="./assets/sobre.svg" width="850" alt="Sou full-stack developer na Universidade de Aveiro e trabalho sobretudo em backend. Terminei recentemente o mestrado em Comunicação e Tecnologias Web e procuro a próxima equipa."/></picture>
 </div>
 
 </details>
