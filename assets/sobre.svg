@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="850" height="293" viewBox="0 0 850 293" role="img" aria-label="Sobre mim: full-stack developer na Universidade de Aveiro, focado em backend. A terminar o mestrado em Comunicação e Tecnologias Web e à procura da próxima equipa.">
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="293" viewBox="0 0 850 293" role="img" aria-label="Sobre mim: full-stack developer na Universidade de Aveiro, focado em backend. Mestrado em Comunicação e Tecnologias Web concluído, à procura da próxima equipa.">
   <defs><style>
       .sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
       .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
@@ -30,7 +30,7 @@
       <tspan x="44" y="152">Sou full-stack developer na <tspan fill="#ededef" font-weight="600">Universidade de Aveiro</tspan> e trabalho sobretudo em backend.</tspan>
       <tspan x="44" y="175">Desenvolvo o <tspan fill="#ededef" font-weight="600">Ser+</tspan> de ponta a ponta: desde o desenho dos microserviços até à infraestrutura em</tspan>
       <tspan x="44" y="198">produção, passando pelo dashboard web e pela integração de IA.<tspan fill="#ededef" font-weight="600"></tspan></tspan>
-      <tspan x="44" y="233">Estou a terminar o <tspan fill="#ededef" font-weight="600">mestrado em Comunicação e Tecnologias Web</tspan>, com investigação em sistemas de</tspan>
+      <tspan x="44" y="233">Terminei recentemente o <tspan fill="#ededef" font-weight="600">mestrado em Comunicação e Tecnologias Web</tspan>, com dissertação sobre sistemas de</tspan>
       <tspan x="44" y="256">recomendação, A/B testing e observabilidade. Procuro a <tspan fill="#ededef" font-weight="600">próxima equipa</tspan> para construir sistemas a sério.</tspan>
     </text>
   </g>
